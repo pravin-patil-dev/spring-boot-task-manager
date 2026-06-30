@@ -1,5 +1,5 @@
 # Task Manager — Fullstack Java Project
-
+This is a test change for practicing pull requests.
 A complete fullstack Task & Project Manager built for practicing fullstack Java development (and great as a sandbox project to open in **Google Antigravity** / any agentic IDE).
 
 - **Backend**: Java 17, Spring Boot 3, Spring Security + JWT, Spring Data JPA, H2 (file-based) database
